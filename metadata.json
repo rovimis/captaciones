@@ -1,0 +1,5 @@
+{
+  "name": "Gestor de Captaciones Inmobiliarias",
+  "description": "Aplicación para gestionar captaciones de propiedades con base de datos compartida y detección de duplicados.",
+  "requestFramePermissions": []
+}
